@@ -1,21 +1,21 @@
 {
-  "asOf": "Dec 2, 2026",
-  "accepted": 152,
+  "asOf": "Dec 3, 2026",
+  "accepted": 148,
   "colors": {
-    "Blue": 60,
-    "Orange": 23,
-    "Red": 16,
+    "Blue": 62,
+    "Orange": 22,
+    "Red": 15,
     "Green": 14,
-    "Yellow": 13,
-    "Pink": 9,
-    "White": 7,
+    "Yellow": 11,
+    "Pink": 10,
+    "White": 6,
     "Purple": 5,
     "Clear": 5,
     "Brown": 3,
     "Black": 1
   },
   "materials": {
-    "McLube": 9,
+    "McLube": 8,
     "Emralon 310": 5,
     "Specialty": 2
   }
