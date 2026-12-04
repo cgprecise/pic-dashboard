@@ -1,18 +1,18 @@
 {
-  "asOf": "Dec 3, 2026",
-  "accepted": 148,
+  "asOf": "Dec 4, 2026",
+  "accepted": 149,
   "colors": {
-    "Blue": 62,
-    "Orange": 22,
-    "Red": 15,
-    "Green": 14,
-    "Yellow": 11,
-    "Pink": 10,
+    "Blue": 63,
+    "Orange": 21,
+    "Green": 16,
+    "Yellow": 12,
+    "Red": 12,
+    "Pink": 11,
+    "Purple": 8,
+    "Clear": 6,
     "White": 6,
-    "Purple": 5,
-    "Clear": 5,
     "Brown": 3,
-    "Black": 1
+    "Black": 2
   },
   "materials": {
     "McLube": 8,
