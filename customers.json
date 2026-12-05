@@ -1,25 +1,25 @@
 {
-  "asOf": "Dec 4, 2026",
-  "inHouseTotal": 134,
+  "asOf": "Dec 5, 2026",
+  "inHouseTotal": 126,
   "rows": [
     {
       "name": "Precix",
-      "count": 21,
+      "count": 18,
       "pinned": true
     },
     {
       "name": "Trelleborg",
-      "count": 20,
+      "count": 19,
       "pinned": true
     },
     {
       "name": "Freudenberg",
-      "count": 19,
+      "count": 16,
       "pinned": false
     },
     {
       "name": "Elastotech Southwest",
-      "count": 11,
+      "count": 10,
       "pinned": false
     }
   ]
