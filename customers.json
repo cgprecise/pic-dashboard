@@ -1,6 +1,6 @@
 {
-  "asOf": "Dec 9, 2026",
-  "inHouseTotal": 137,
+  "asOf": "Dec 10, 2026",
+  "inHouseTotal": 141,
   "rows": [
     {
       "name": "Precix",
@@ -9,7 +9,7 @@
     },
     {
       "name": "Trelleborg",
-      "count": 17,
+      "count": 24,
       "pinned": true
     },
     {
@@ -19,7 +19,7 @@
     },
     {
       "name": "R.L. Hudson",
-      "count": 12,
+      "count": 11,
       "pinned": false
     }
   ]
