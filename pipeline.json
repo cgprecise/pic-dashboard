@@ -1,18 +1,18 @@
 {
-  "asOf": "Dec 11, 2026",
-  "accepted": 145,
+  "asOf": "Dec 12, 2026",
+  "accepted": 152,
   "colors": {
-    "Blue": 65,
-    "Orange": 31,
-    "Yellow": 15,
-    "Green": 14,
+    "Blue": 66,
+    "Orange": 35,
+    "Yellow": 19,
+    "Green": 11,
+    "Red": 9,
     "Pink": 9,
-    "Red": 8,
-    "White": 4,
-    "Purple": 4,
-    "Clear": 2,
-    "Black": 2,
-    "Gray": 1
+    "White": 5,
+    "Clear": 4,
+    "Purple": 3,
+    "Gray": 1,
+    "Black": 1
   },
   "materials": {
     "Emralon 310": 5,
