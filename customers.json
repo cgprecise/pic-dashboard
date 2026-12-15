@@ -1,10 +1,10 @@
 {
-  "asOf": "Dec 14, 2026",
-  "inHouseTotal": 134,
+  "asOf": "Dec 15, 2026",
+  "inHouseTotal": 139,
   "rows": [
     {
       "name": "Precix",
-      "count": 15,
+      "count": 12,
       "pinned": true
     },
     {
