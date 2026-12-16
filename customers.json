@@ -1,25 +1,25 @@
 {
-  "asOf": "Dec 15, 2026",
-  "inHouseTotal": 139,
+  "asOf": "Dec 16, 2026",
+  "inHouseTotal": 132,
   "rows": [
     {
       "name": "Precix",
-      "count": 12,
+      "count": 10,
       "pinned": true
     },
     {
       "name": "Trelleborg",
-      "count": 28,
+      "count": 26,
       "pinned": true
     },
     {
-      "name": "Freudenberg",
-      "count": 16,
+      "name": "Buckeye Rubber & Packing",
+      "count": 10,
       "pinned": false
     },
     {
-      "name": "R.L. Hudson",
-      "count": 8,
+      "name": "Freudenberg",
+      "count": 10,
       "pinned": false
     }
   ]
