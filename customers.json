@@ -1,15 +1,15 @@
 {
-  "asOf": "Dec 16, 2026",
-  "inHouseTotal": 132,
+  "asOf": "Dec 17, 2026",
+  "inHouseTotal": 119,
   "rows": [
     {
       "name": "Precix",
-      "count": 10,
+      "count": 8,
       "pinned": true
     },
     {
       "name": "Trelleborg",
-      "count": 26,
+      "count": 23,
       "pinned": true
     },
     {
