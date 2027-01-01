@@ -1,6 +1,6 @@
 {
-  "asOf": "Dec 31, 2026",
-  "accepted": 90,
+  "asOf": "Jan 1, 2027",
+  "accepted": 91,
   "colors": {
     "Blue": 43,
     "Orange": 19,
@@ -15,6 +15,7 @@
   },
   "materials": {
     "McLube": 7,
-    "Emralon 310": 2
+    "Emralon 310": 2,
+    "Klübertop": 1
   }
 }
